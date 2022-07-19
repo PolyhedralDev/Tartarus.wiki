@@ -31,4 +31,4 @@ For example, if I want to disable `BLOODY_REMNANTS` from generating, I can eithe
 
 If I want to increase the chance of `CRYSTALLINE_VELDTS` generating, I can also replace the `1` to a different number, such as `5`. Lowering the number will lower the chance of that specific biome generating.
 
-If you 
+If you are unsure what a weighted pool is, you can look at this page on the Terra Wiki: https://terra.polydev.org/config/development/samplers/Weighted-Pools (Page currently does not exist)
