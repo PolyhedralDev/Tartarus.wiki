@@ -1,11 +1,9 @@
 * [Home](https://github.com/Jason-Ding19/Tartarus/wiki)
 
 **Modifying Pack Values**
-
 * [Modifying the Config Pack](https://github.com/Jason-Ding19/Tartarus/wiki/Modifying-the-Config-Pack)
 
 **Biome List**
-
 * [Basaltic Deltas](https://github.com/Jason-Ding19/Tartarus/wiki/Basaltic-Deltas)
 * [Bloodless Undergrowth](https://github.com/Jason-Ding19/Tartarus/wiki/Bloodless-Undergrowth)
 * [Bloody Remnants](https://github.com/Jason-Ding19/Tartarus/wiki/Bloody-Remnants)
