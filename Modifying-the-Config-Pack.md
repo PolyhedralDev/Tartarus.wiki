@@ -9,3 +9,21 @@ To change the size of every biome, scroll down to the `biome-size` value, and ch
 biome-size: 1
 ```
 `1` is the default value. To make biomes twice as large, simply change the number to `2`. To make biomes twice as small, change the number to `0.5`, etc.
+
+### Disabling a Biome
+If you want to prevent a biome from generating, you can delete the corresponding biome from the weighted list from `biome-pool`.
+```
+biome-pool:
+  - BASALTIC_DELTAS: 5
+  - BLOODLESS_UNDERGROWTH: 3
+  - BLOODY_REMNANTS: 3
+  - CORRUPTED_WASTES: 7
+  - CRIMSON_FOREST: 6
+  - CRYSTALLINE_VELDTS: 1
+  - FLAMING_HELLSCAPES: 5
+  - LIFELESS_SPIRES: 3
+  - SERRATED_MOUNTAINS: 4
+  - SOUL_VALLEY: 2
+  - TORRID_CRAGS: 4
+  - WARPED_FOREST: 6
+```
