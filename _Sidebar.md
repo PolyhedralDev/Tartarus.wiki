@@ -17,3 +17,6 @@
 * [Soul Valleys](https://github.com/Jason-Ding19/Tartarus/wiki/Soul-Valleys)
 * [Torrid Crags](https://github.com/Jason-Ding19/Tartarus/wiki/Torrid-Crags)
 * [Warped Forest](https://github.com/Jason-Ding19/Tartarus/wiki/Warped-Forest)
+
+**Misc**
+* [Future Biomes](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
