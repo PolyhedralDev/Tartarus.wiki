@@ -10,7 +10,7 @@ biome-size: 1
 ```
 `1` is the default value. To make biomes twice as large, simply change the number to `2`. To make biomes twice as small, change the number to `0.5`, etc.
 
-### Disabling a Biome
+### Changing the Frequency and Disabling a Biome
 If you want to prevent a biome from generating, you can delete the corresponding biome from the weighted list from `biome-pool`.
 ```
 biome-pool:
@@ -27,3 +27,8 @@ biome-pool:
   - TORRID_CRAGS: 4
   - WARPED_FOREST: 6
 ```
+For example, if I want to disable `BLOODY_REMNANTS` from generating, I can either set the `3` next to it to `0`, or I can completely delete the entire line.
+
+If I want to increase the chance of `CRYSTALLINE_VELDTS` generating, I can also replace the `1` to a different number, such as `5`. Lowering the number will lower the chance of that specific biome generating.
+
+If you 
