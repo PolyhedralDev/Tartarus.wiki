@@ -1,6 +1,10 @@
 **Home**
 * [Home](https://github.com/Jason-Ding19/Tartarus/wiki)
 
+**Pack Information**
+* [Pack Installation](https://github.com/Jason-Ding19/Tartarus/wiki/Pack-Installation)
+* [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
+
 **Modifying Pack Values**
 * [Modifying the Config Pack](https://github.com/Jason-Ding19/Tartarus/wiki/Modifying-the-Config-Pack)
 
@@ -17,7 +21,3 @@
 * [Soul Valleys](https://github.com/Jason-Ding19/Tartarus/wiki/Soul-Valleys)
 * [Torrid Crags](https://github.com/Jason-Ding19/Tartarus/wiki/Torrid-Crags)
 * [Warped Forest](https://github.com/Jason-Ding19/Tartarus/wiki/Warped-Forest)
-
-**Misc**
-* [Pack Installation](https://github.com/Jason-Ding19/Tartarus/wiki/Pack-Installation)
-* [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
