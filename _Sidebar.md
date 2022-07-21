@@ -19,4 +19,5 @@
 * [Warped Forest](https://github.com/Jason-Ding19/Tartarus/wiki/Warped-Forest)
 
 **Misc**
-* [Future Biomes](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
+* [Pack Installation](https://github.com/Jason-Ding19/Tartarus/wiki/Pack-Installation)
+* [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
