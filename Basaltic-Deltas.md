@@ -1,4 +1,4 @@
-![basaltic_deltas](https://user-images.githubusercontent.com/76827500/180016982-cf9e0691-32f0-4d4b-a132-ec532dff6d95.png)
+![basaltic_deltas](https://user-images.githubusercontent.com/76827500/180121809-e2953586-7d4e-4317-a2b7-89ebc7389975.png)
 
 Basaltic Deltas is a remake of the vanilla counterpart, Basalt Deltas. The generation is fairly similar, however you can see some notable changes as you explore the world, mainly of the vast amount of extra space and height, instead of the cramped area in its corresponding vanilla biome.
 
