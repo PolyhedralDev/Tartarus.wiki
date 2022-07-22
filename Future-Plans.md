@@ -18,3 +18,8 @@ Once Terra supports custom structures again, I will hopefully be creating custom
 
 * `Piglin Camp` A camplike site where small structures of tents and buildings can be found, where Piglin Brutes reside. Normal Piglins do not spawn here
 * `Chaos Citadel` A battle tower composed of mainly Red Nether Bricks, with Mob Spawners on each floor of the tower. This is similar to [AtomicStryker's BattleTowers](https://www.curseforge.com/minecraft/mc-mods/atomicstrykers-battle-towers)
+
+## Biome Distribution System
+Currently, biomes generate randomly. Meaning you have a chance of coming across any other biome once you've reached the edge of another. I am planning to implement a custom and more sophisticated way of generating these biomes. 
+
+Each biome has at least one type assigned to it (this is the `Visceral`, `Ethereal`, `Colossal`, etc tag). Based on the neighboring biomes' tag(s), biomes with similar tags will generate next to each other, while biomes with differing tags will not. That way, you will get similar themes and biomes as you explore across the Nether.
