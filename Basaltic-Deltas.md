@@ -4,6 +4,9 @@
 ## Types
 **`Brutal`**
 
+## Default Rarity
+**`Common`**
+
 ## Notable Resources
 ### Blocks
 * Glowstone
