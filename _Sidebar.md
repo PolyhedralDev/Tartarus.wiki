@@ -3,6 +3,7 @@
 
 **Pack Information**
 * [Pack Installation](https://github.com/Jason-Ding19/Tartarus/wiki/Pack-Installation)
+* [Biome System](https://github.com/Jason-Ding19/Tartarus/wiki/Biome-System)
 * [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Plans)
 
 **Modifying Pack Values**
