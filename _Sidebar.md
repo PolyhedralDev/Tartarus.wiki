@@ -3,7 +3,7 @@
 
 **Pack Information**
 * [Pack Installation](https://github.com/Jason-Ding19/Tartarus/wiki/Pack-Installation)
-* [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Biomes)
+* [Future Plans](https://github.com/Jason-Ding19/Tartarus/wiki/Future-Plans)
 
 **Modifying Pack Values**
 * [Modifying the Config Pack](https://github.com/Jason-Ding19/Tartarus/wiki/Modifying-the-Config-Pack)
