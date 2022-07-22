@@ -13,3 +13,8 @@ These are some general descriptions of biomes that I might add into Tartarus in 
 ## Ores
 Since there are no ores generating at all in the pack, I will generate Nether ores (or perhaps even Overworld ones, depending on the biome), with different amounts in each specific biome. Most ores will, of course, be hidden underground.
 
+## Custom Structures
+Once Terra supports custom structures again, I will hopefully be creating custom Nether Fortresses, Bastions, and add even some of my own structures that don't exist in the base vanilla game. Here is a small list that I might be implementing in the future.
+
+* `Piglin Camp` A camplike site where small structures of tents and buildings can be found, where Piglin Brutes reside. Normal Piglins do not spawn here
+* `Chaos Citadel` A battle tower composed of mainly Red Nether Bricks, with Mob Spawners on each floor of the tower. This is similar to [AtomicStryker's BattleTowers](https://www.curseforge.com/minecraft/mc-mods/atomicstrykers-battle-towers)
