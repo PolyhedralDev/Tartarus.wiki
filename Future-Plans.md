@@ -9,6 +9,7 @@ These are some general descriptions of biomes that I might add into Tartarus in 
 * `Luminous Gardens` A biome with various light-emitting blocks, such as Glowstone, Crying Obsidian, and Shroomlights, as well as many Huge Crimson Fungi present - `Superficial`
 * `Sawtooth Caverns` Fleshy terrain with a good heap of Netherrack and other red-pink blocks, with Dripstone and huge speleothems scattering the landscape - `Visceral`
 * `Stygian Abyss` A dark biome composed mainly of Obsidian and Obsidian spikes - `Brutal`, `Ethereal`
+* `Vibrant Thickets` A Warped version of the Luminous Gardens - `Superficial`
 
 ## Ores
 Since there are no ores generating at all in the pack, I will generate Nether ores (or perhaps even Overworld ones, depending on the biome), with different amounts in each specific biome. Most ores will, of course, be hidden underground.
