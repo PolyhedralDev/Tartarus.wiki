@@ -5,7 +5,7 @@
 **`Superficial`** **`Viceral`**
 
 ## Default Rarity
-**`Common`**
+**`Rare`**
 
 ## Background
 WIP
