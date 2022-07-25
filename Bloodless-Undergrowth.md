@@ -8,3 +8,4 @@
 **`Rare`**
 
 ## Background
+Bloodless Undergrowth is similar to the Warped Forest, however Huge Fungi does not generate in this biome. Rather, large vein-like structures protrude from the ground and the lava sea, providing an eerie feel when traversing through this biome. Shroomlights dot the landscape, bringing light to an unforgiving landscape. From a distance, they could be seen as twinkling eyes.
