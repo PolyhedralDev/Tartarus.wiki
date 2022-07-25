@@ -2,10 +2,9 @@
 
 # Bloodless Undergrowth
 ## Types
-**`Superficial`** **`Viceral`**
+**`Superficial`** **`Visceral`**
 
 ## Default Rarity
 **`Rare`**
 
 ## Background
-WIP
