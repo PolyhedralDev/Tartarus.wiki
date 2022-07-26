@@ -10,6 +10,7 @@ These are some general descriptions of biomes that I might add into Tartarus in 
 * `Sawtooth Caverns` Fleshy terrain with a good heap of Netherrack and other red-pink blocks, with Dripstone and huge speleothems scattering the landscape - `Visceral`
 * `Stygian Abyss` A dark biome composed mainly of Obsidian and Obsidian spikes - `Brutal`, `Ethereal`
 * `Vibrant Thickets` A Warped version of the Luminous Gardens - `Superficial`
+* `Defiled Woodlands` A dark forest with looming hell-like trees - `Ethereal`, `Superficial`
 
 ## Ores
 Since there are no ores generating at all in the pack, I will generate Nether ores (or perhaps even Overworld ones, depending on the biome), with different amounts in each specific biome. Most ores will, of course, be hidden underground.
