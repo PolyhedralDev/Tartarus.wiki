@@ -8,4 +8,4 @@
 **`Extremely Rare`**
 
 ## Background
-WIP
+Shards of Amethyst Crystals glitter on the surfaces of this strange fantastical biome. Ledges protrude from the walls, with spikes of the purple jewel snaking across the landscape. Pillars of Amethyst rise from the depths, casting a purple light over the area. If you listen closely, you may hear the twinkling of the crystals in the distance.
