@@ -8,4 +8,4 @@
 **`Common`**
 
 ## Background
-WIP
+A biome where the condemned are sent, Flaming Hellscapes suits well for a torturous location. Columns of Red Nether Brick rise up in the biome, with lava streaks running down from the ceiling. Alongside the Magma Blocks lying in wait on the ground, Pointed Dripstone may skewer you if you happen to misstep. Skeletal trees dot the landscape, providing a feel of suffering. Most say they transformed due to the intense heat. But some say it was made of victims from the past.
