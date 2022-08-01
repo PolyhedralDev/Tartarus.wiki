@@ -26,4 +26,4 @@ Currently, biomes generate randomly. Meaning you have a chance of coming across 
 
 Each biome has at least one type assigned to it (this is the `Visceral`, `Ethereal`, `Colossal`, etc tag). Based on the neighboring biomes' tag(s), biomes with similar tags will generate next to each other, while biomes with differing tags will not. That way, you will get similar themes and biomes as you explore across the Nether.
 
-3D biomes are also planned to be implemented in the future, so you will find various biomes not only in front or behind you, but above and below.
+3D biomes are also planned to be implemented in the future, so you will find various biomes not only in front or behind you, but above and below. Some slightly different generation rules will be used based on the biome tags, but the system will be generally the same.
