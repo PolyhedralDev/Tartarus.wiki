@@ -12,6 +12,9 @@ These are some general descriptions of biomes that I might add into Tartarus in 
 * `Vibrant Thickets` A Warped version of the Luminous Gardens - `Superficial`
 * `Defiled Woodlands` A dark forest with looming hell-like trees - `Ethereal`, `Superficial`
 
+## Biome Upgrade
+Some biomes will be a little messy by my current standards (it's been 4 months since I last updated this pack) and will receive either a small tweak or a complete overhaul in the future, depending on the biome.
+
 ## Ores
 Since there are no ores generating at all in the pack, I will generate Nether ores (or perhaps even Overworld ones, depending on the biome), with different amounts in each specific biome. Most ores will, of course, be hidden underground.
 
