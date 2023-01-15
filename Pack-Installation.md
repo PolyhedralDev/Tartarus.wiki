@@ -1,4 +1,4 @@
-When you download the code as a `.zip` file from GitHub, make sure to extract the file and install the folder inside it. GitHub tends to package an extra folder inside the `.zip`, so the pack will not load if that is the case. 
+To download this pack, go to the releases located at the bottom right corner of the home of the repository. Download the first file underneath the Assets header (the one with the cube next to it), and you will be able to proceed to install the pack.
 
 ## Installing via `bukkit.yml`
 Firstly, make sure to set `generate-structures` to `false` in `server.properties` before you start/restart your server, as Terra will try to locate a suitable place for Strongholds to generate, which of course will not succeed and the server will crash, due to the generation being in the Nether. Disabling structures will make Terra skip this step, and thus prevent the server from crashing. Make sure you are on Minecraft v1.19.x, otherwise this step will not be skipped, and will cause further problems. In a future version of Terra, custom structures will be supported and hopefully will fix this issue. 
