@@ -3,7 +3,7 @@ To download this pack, go to the releases located at the bottom right corner of 
 ## Installing via `bukkit.yml`
 Firstly, make sure to set `generate-structures` to `false` in `server.properties` before you start/restart your server, as Terra will try to locate a suitable place for Strongholds to generate, which of course will not succeed and the server will crash, due to the generation being in the Nether. Disabling structures will make Terra skip this step, and thus prevent the server from crashing. Make sure you are on Minecraft v1.19.x, otherwise this step will not be skipped, and will cause further problems. In a future version of Terra, custom structures will be supported and hopefully will fix this issue. 
 
-After you do that, simply install this pack like any other Terra generation pack. Add these lines to the end of `bukkit.yml`. The ID of the pack is `TARTARUS`. However, rather than specifying the pack to generate in `world`, you would insert `world_nether`:
+After you do that, simply install this pack like any other Terra generation pack. Add these lines to the end of `bukkit.yml`. The ID of the pack is `TARTARUS`. However, rather than specifying the pack to generate in `world`, you would replace it with `world_nether`:
 
 ```
 worlds:
